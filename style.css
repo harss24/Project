@@ -1,0 +1,191 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: cursive;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background: black;
+    font-size: 10px;
+    padding: 15px;
+    position: sticky;
+    text-align: right;
+    top: 0;
+}
+nav a{
+    color: skyblue;
+    text-decoration: none;
+    margin: 0 15px;
+}
+nav a:hover{
+    text-decoration: underline;
+    color: cyan;
+}
+section{
+    padding: 50px;
+    height: 90ch;
+    transition: 0.45s;
+}
+#home{
+    background: skyblue;
+    color: black;
+}
+#print{
+    background: skyblue;
+    color: black;
+}
+#size{
+    background: skyblue;
+    color: black;
+}
+#about{
+    background: skyblue;
+    color: black;
+}
+#contact{
+    background: skyblue;
+    color: black;
+}
+#home:target{
+    background: skyblue;
+}
+#print:target{
+    background: skyblue;
+}
+#size:target{
+    background: skyblue;
+}
+#about:target{
+    background: skyblue;
+}
+#contact:target{
+    background: skyblue;
+}
+.contact {
+  padding: 4rem 6%;
+  background: skyblue;
+  text-align: center;
+}
+.contact h2 {
+  color: black;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.contact p {
+  margin-bottom: 2rem;
+}
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 1rem;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  background: white;
+  color: black;
+}
+.contact-form button {
+  background-color: black;
+  color: skyblue;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.contact-form button:hover {
+  background-color: cyan;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 600px;
+}
+ul li{
+    color: white;
+    background: black;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.product-img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+h1{
+    color: black;
+    padding: 0;
+    margin: 20px auto;
+    border: 5px solid black;
+}
+footer {
+  background: skyblue;
+  text-align: center;
+  padding: 1rem;
+  color: black;
+  font-size: 0.9rem;
+}
+.s1{
+    margin: 0;
+    font-weight: bold;
+    font-size: 80px;
+    font-family: cursive;
+    text-transform: capitalize;
+    text-align: left;
+    justify-content: center;
+}
+.s2{
+    margin: 0;
+    font-weight: bold;
+    font-size: 25px;
+    font-family: cursive;
+    text-transform: capitalize;
+    text-align: center;
+    justify-content: center;
+}
+.btn{
+    border-radius: 10px;
+    padding: 5px;
+    text-align: center;
+    align-items: center;
+    background: black;
+    color: skyblue;
+    text-decoration: none;
+}
+.btn:hover{
+    color: cyan;
+}
+.container{
+    max-width:1000px;
+    margin: 0 auto;
+    padding: 24px;
+}
+figcaption {
+    text-align: center;
+    margin-top: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.center{
+    text-align: center;
+}
+
+
